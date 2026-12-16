@@ -21,9 +21,19 @@
  * Adicinar as dependências, conforme o projeto! E gere o arquivo tipo zip.
 -------------------------------------------------------------
 
- *** PARTE 02
+    *** PARTE 02 ****
 
  Com o arquivo zip, extraia para uma pasta onde vai ser a origem do projeto.
 
  * Abra a pasta no intellij e verifique as 'instalações de dependências e arquivos da versão'
+---------------------------------------------------------------
 
+    *** PARTE 03 ****
+
+ Registrar componentes, na aula foi copiado os arquivos da aula anterior e colados aqui, para o uso de 'componentes'.
+
+ * (@Component) O que acontece quando a aplicação sobe:
+    -* Etiqueta na classe (@Component): Fica gravada nos metadados da classe TaxService para sinalizar ao Spring: "esta classe deve virar um componente gerenciado por você".
+
+ * (@Serice) Faz o mesmo que @Component, mas contém semântica ao JAVA.
+    -* Então, demos preferência em usar @Service!
