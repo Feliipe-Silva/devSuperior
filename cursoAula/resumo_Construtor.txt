@@ -25,3 +25,20 @@ public class Employee {
 Logo, ele ganha valores, e passa esse valores para as variáveis (private string exemplo;)
 
 Quem com isso eu posso usar esse valor para trabalhar o seu uso. Se for valor, somar, dividir, subtrair ou deixar visível para imprimir ?
+
+-------------------------
+
+
+	RESPOSTA: 
+
+
+ Exato! É exatamente esse o fluxo: o construtor recebe os valores passados em new Employee("Maria", 4000.0) e grava esses valores nos atributos privados (name e grossSalary) daquele objeto.
+Como name e grossSalary são private, você não acessa employee.name diretamente de fora da classe — você acessa por meio dos métodos públicos getName() e getGrossSalary().
+
+ O que você pode fazer com esses valores a partir daí
+
+ * Imprimir / deixar visível: usar employee.getName() e employee.getGrossSalary() dentro de System.out.println(...) para mostrar na tela.
+
+ * Somar, subtrair, multiplicar ou dividir: como grossSalary é double, você pode fazer operações matemáticas com ele (por exemplo, calcular desconto, imposto ou salário líquido).
+
+ * Passar para outra classe ou método: entregar o objeto employee (ou employee.getGrossSalary()) para uma classe de serviço como SalaryService fazer a conta.
