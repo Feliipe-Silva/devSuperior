@@ -20,14 +20,13 @@ public class Employee {
 }
 
 
-*Então, ele recebi e os valores adicionado ao 'new NomeDoConstrutor(exemplo, exemplo)'.
+ * Então, ele recebi e os valores adicionado ao 'new NomeDoConstrutor(exemplo, exemplo)'.
 
-Logo, ele ganha valores, e passa esse valores para as variáveis (private string exemplo;)
+ Logo, ele ganha valores, e passa esse valores para as variáveis (private string exemplo;)
 
-Quem com isso eu posso usar esse valor para trabalhar o seu uso. Se for valor, somar, dividir, subtrair ou deixar visível para imprimir ?
+ Que com isso eu posso usar esse valor para trabalhar o seu uso. Se for valor (somar, dividir, subtrair) ou deixar visível para imprimir ?
 
--------------------------
-
+---------------------------------------------------
 
 	RESPOSTA: 
 
