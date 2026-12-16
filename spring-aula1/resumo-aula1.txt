@@ -1,0 +1,29 @@
+---------- SPRING-AULA 01 ---------------
+
+ Primeiro criamos o arquivo 'spring boot' no site do spring -> (Spring Initializr) https://start.spring.io/tab=readme-ov-file.
+
+  * Então verifica a linguagem e adiciona 'Maven' ou 'Gradle groovy'
+
+	-* Maven e Gradle são ferramentas de build e gerenciamento de dependências para projetos Java. Elas cuidam de baixar as bibliotecas do Spring Boot (como Web, JPA, Security), compilar o código Java, rodar testes e empacotar a aplicação final (como um arquivo .jar), além de usarem o Maven Wrapper (mvnw) ou Gradle Wrapper (gradlew) para rodar o build sem exigir instalação prévia manual no sistema. 
+
+
+ * Logo, em seguida a versão do spring boot
+ 
+	-* Sempre se usa a versão mais atual!
+
+
+ * Passando abaixo, Exemplo do nome do registro
+
+	-* 'Jar' e 'Properties'
+	-* Versão do .java
+
+
+ * Adicinar as dependências, conforme o projeto! E gere o arquivo tipo zip.
+-------------------------------------------------------------
+
+ *** PARTE 02
+
+ Com o arquivo zip, extraia para uma pasta onde vai ser a origem do projeto.
+
+ * Abra a pasta no intellij e verifique as 'instalações de dependências e arquivos da versão'
+
